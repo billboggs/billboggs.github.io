@@ -11,8 +11,8 @@ describe('Header', () => {
 
     expect(screen.getByRole('img')).toBeInTheDocument();
 
-    // Validate that we have 2 links, the logo home link and home
+    // Validate that we have 3 links, the logo home link, home and resume
     const headerLinks = screen.getAllByRole('link');
-    expect(headerLinks).toHaveLength(2);
+    expect(headerLinks).toHaveLength(3);
   });
 });
