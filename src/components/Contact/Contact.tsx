@@ -1,8 +1,6 @@
-import {Anchor, Flex, Tooltip} from '@mantine/core';
+import {Anchor, Flex} from '@mantine/core';
 import {BiLogoGmail} from 'react-icons/bi';
-import {FaDownload, FaGithub, FaLinkedin} from 'react-icons/fa';
-
-import {RESUME_URL} from '@billboggs/constants';
+import {FaGithub, FaLinkedin} from 'react-icons/fa';
 
 import {
   GITHUB_LABEL,
@@ -41,16 +39,6 @@ const Contact = () => {
       >
         <BiLogoGmail size={ICON_SIZE} />
       </Anchor>
-      <Tooltip label="Download Resume">
-        <Anchor
-          aria-label="Download Resume"
-          c="inherit"
-          href={RESUME_URL}
-          target="_blank"
-        >
-          <FaDownload />
-        </Anchor>
-      </Tooltip>
     </Flex>
   );
 };
